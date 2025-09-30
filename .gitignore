@@ -1,6 +1,5 @@
 # VS Code settings and workspace files
 
-*.code-workspace
 
 # Temporary files
 *.app
