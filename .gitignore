@@ -1,0 +1,72 @@
+# VS Code settings and workspace files
+
+*.code-workspace
+
+# Temporary files
+*.app
+*.flf
+*.g.xlf
+rad.json
+*.tmp
+*.bak
+
+# Translation files
+Translations/*_*.xlf
+*.g.xlf
+
+# Build outputs
+.alpackages/
+.packages/
+.output/
+.buildartifacts/
+.snapshots/
+.layout/
+
+# Test results
+TestResults*.xml
+TestResults/
+bcptTestResults/
+
+# Business Central specific
+*.app.json
+# Don't ignore app.json as it contains important configuration
+!app.json
+rad.json
+.altemplates/
+.alcache/
+*.g.xlf
+
+# Environment files
+*.environs.json
+.env
+
+# Symbols
+.symbols/
+symbols/
+
+# Dependencies
+node_modules/
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+debug.log*
+npm-debug.log*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# Custom local settings
+*.local.*
+local.settings.json
+
+.layout/
